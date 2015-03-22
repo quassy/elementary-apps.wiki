@@ -1,3 +1,3 @@
 Welcome to the elementary-apps wiki!
 
-[[include:Home]]
+[[include:Vocal.md]]
